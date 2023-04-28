@@ -1,0 +1,1 @@
+Info about our team and project ! <3
