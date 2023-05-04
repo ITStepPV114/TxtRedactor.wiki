@@ -4,7 +4,7 @@
 * Сame up with the name of the team
 * Create team's repository [Link](https://github.com/ITStepPV114/TxtRedactor.git)
 * Editor concept (Word, Notepad)
-* Searched nuget patscages for information that might help us build a Thredactor
+* Searched nuget patscages for information that might help us build a TxtRedactor
 
 2. ### Project work: 
 * Create first WPF desing for redactor main window
