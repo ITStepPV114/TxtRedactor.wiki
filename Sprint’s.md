@@ -15,3 +15,13 @@
 * Think about name of our program
 * Improve save button
 * As a user I have completed the task of opening various types of text files for editing
+
+> ## Sprint 3
+
+* As a User i want to print document
+* Realize html redactor in nootebok
+* Design form, add some colourful themes
+* StatusBar
+* Note resilts of sprint 2 to GitHub WiKi
+* Find color designs
+* As a user I want to change themes for window
