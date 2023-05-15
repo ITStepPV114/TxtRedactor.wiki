@@ -1,6 +1,6 @@
-# Functions
+## # Functions
 Open, Save files different formats. Edit font and view themes.
-# Contributors
+## # Contributors
 Prorok Volodymyr()
 Kisil' Dmytro()
 
