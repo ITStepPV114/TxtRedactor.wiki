@@ -1,5 +1,8 @@
-# WELCOME 
-In this Wiki is locate info about our team and project "TypoTamer"! <3
+# Functions
+Open, Save files different formats. Edit font and view themes.
+# Contributors
+Prorok Volodymyr()
+Kisil' Dmytro()
 
 ### by Metateam
 
